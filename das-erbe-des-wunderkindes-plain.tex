@@ -1,5 +1,5 @@
 % Teile der LaTeX Workshop Extension von VS Code mit, nach welchem Rezept (Rezepte sind definiert in .vscode/settings.json) das PDF-Dokument erstellt werden soll. 
-%!LW recipe = das-erbe-des-wunderkindes-recipe
+%!LW recipe = das-erbe-des-wunderkindes-plain-recipe
 
 
 
@@ -7,8 +7,8 @@
     \newcommand{\gend}[2]{#2} % Command für Gendern
     \setlength{\parindent}{16pt} % Indent bei Absatzanfang
     % Command für Pu'Xif
-        %\newcommand{\puxif}[1]{}
-        \newcommand{\puxif}[1]{#1}
+        \newcommand{\puxif}[1]{}
+        %\newcommand{\puxif}[1]{#1}
 
 
 
@@ -35,6 +35,8 @@
         pdfpagemode=FullScreen,
     }
 
+\usepackage[none]{hyphenat} % keine Zeilenumbrüche mitten im Wort
+
 \usepackage[most]{tcolorbox} % für farbige Boxen
     \NewEnviron{chapterbox}{\newpage\BODY} % box für chapter-Anfänge
     \NewEnviron{commentbox}{\BODY} % box für Kommentare
@@ -56,8 +58,8 @@
     \setlength{\cftsecindent}{0pt} % kein Einrücken im toc
 
 % Define some new commands.
-\newcommand{\az}[1]{#1 nach andorischer Zeitrechnung}
-\newcommand{\jdh}[1]{Im Jahre des Herrn #1}
+\newcommand{\az}[1]{#1 nach andorischer Zeitrechnung.}
+\newcommand{\jdh}[1]{Im Jahre des Herrn #1.}
 \newcommand{\trennzeichen}{*}
 
 % Define some commands to simply pass empty.
@@ -93,19 +95,10 @@
 
 \pagestyle{empty}
 \fontsize{5}{6}\selectfont % Make fontsize smol.
+\sloppy % Prefer lots of whitespace over page overshoots.
 
 
-
-% Titelseite
-\AddToShipoutPictureBG*{%
-    \includegraphics[width=\paperwidth,height=\paperheight]{%
-        das-erbe-des-wunderkindes/hintergrund/edw-cover-text.jpg%
-    }
-}
-\null
-\newpage
-
-
+Das Erbe des Wunderkindes und andere andorische Erzählungen.
 
 Dies ist eine Version ohne Verzierungen, fixe Formatierung, Fußnoten oder Firlefanz. Für die Vollversion siehe https://legenden-von-andor.de/forum/viewtopic.php?f=11\&t=10516 oder https://butterbrotbaer.github.io\#das-erbe-des-wunderkindes.
 \newpage

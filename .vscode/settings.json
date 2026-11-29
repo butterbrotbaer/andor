@@ -10,6 +10,22 @@
             "command":  "biber",
             "args":     ["%DOCFILE%"],
         },
+        {
+            "name":     "convert-pdf-to-txt",
+            "command":  "ebook-convert",
+            "args":     ["%DOC%.pdf", "%DOC%.txt", "--insert-blank-line"],
+        }, 
+        {
+            "name":     "convert-pdf-to-epub",
+            "command":  "ebook-convert",
+            "args":     [
+                "%DOC%.pdf", 
+                "%DOC%.epub", 
+                "--remove-paragraph-spacing", 
+                "--remove-paragraph-spacing-indent-size", "2.5", 
+                "--cover", "das-erbe-des-wunderkindes/hintergrund/edw-cover-text.jpg",
+            ],
+        }, 
     ],
     "latex-workshop.latex.recipes": [
         {
@@ -17,12 +33,16 @@
             "tools":    ["lualatex","lualatex"],
         },
         {
+            "name":     "alle-helden-ueberall-recipe",
+            "tools":    ["lualatex","biber","lualatex","lualatex"],
+        },
+        {
             "name":     "das-erbe-des-wunderkindes-recipe",
             "tools":    ["lualatex","lualatex"],
         },
         {
-            "name":     "alle-helden-ueberall-recipe",
-            "tools":    ["lualatex","biber","lualatex","lualatex"],
+            "name":     "das-erbe-des-wunderkindes-plain-recipe",
+            "tools":    ["lualatex","lualatex","convert-pdf-to-txt","convert-pdf-to-epub"],
         },
     ],
     "ltex.language": "de-DE",
