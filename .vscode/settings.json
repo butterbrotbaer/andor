@@ -3,7 +3,17 @@
         {
             "name":     "lualatex",
             "command":  "lualatex",
-            "args":     ["-file-line-error","-interaction=nonstopmode","-synctex=1","%DOC%.tex"],
+            "args":     [
+                "-file-line-error","-interaction=nonstopmode","-synctex=1","%DOC%.tex",
+            ],
+        },
+        {
+            "name":     "lualatex-puxif",
+            "command":  "lualatex",
+            "args":     [
+                "-file-line-error","-interaction=nonstopmode","-synctex=1","%DOC%.tex",
+            ],
+            "env":      {"puxif": "all"},
         },
         {
             "name":     "biber",
@@ -11,19 +21,32 @@
             "args":     ["%DOCFILE%"],
         },
         {
-            "name":     "convert-pdf-to-txt",
-            "command":  "ebook-convert",
-            "args":     ["%DOC%.pdf", "%DOC%.txt", "--insert-blank-line"],
-        }, 
-        {
-            "name":     "convert-pdf-to-epub",
+            "name":     "edw-txt",
             "command":  "ebook-convert",
             "args":     [
-                "%DOC%.pdf", 
-                "%DOC%.epub", 
+                "das-erbe-des-wunderkindes-plain.pdf", 
+                "das-erbe-des-wunderkindes.txt", 
+                "--insert-blank-line",
+            ],
+        }, 
+        {
+            "name":     "edw-puxif-txt",
+            "command":  "ebook-convert",
+            "args":     [
+                "das-erbe-des-wunderkindes-plain.pdf", 
+                "das-erbe-des-wunderkindes-puxif.txt", 
+                "--insert-blank-line",
+            ],
+        },
+        {
+            "name":     "edw-epub",
+            "command":  "ebook-convert",
+            "args":     [
+                "das-erbe-des-wunderkindes-plain.pdf", 
+                "das-erbe-des-wunderkindes.epub", 
                 "--remove-paragraph-spacing", 
-                "--remove-paragraph-spacing-indent-size", "2.5", 
-                "--cover", "das-erbe-des-wunderkindes/hintergrund/edw-cover-text.jpg",
+                "--remove-paragraph-spacing-indent-size","2.5", 
+                "--cover","das-erbe-des-wunderkindes/hintergrund/edw-cover-text.jpg",
             ],
         }, 
     ],
@@ -42,7 +65,10 @@
         },
         {
             "name":     "das-erbe-des-wunderkindes-plain-recipe",
-            "tools":    ["lualatex","lualatex","convert-pdf-to-txt","convert-pdf-to-epub"],
+            "tools":    [
+                "lualatex-puxif","lualatex-puxif","edw-puxif-txt",
+                "lualatex","lualatex","edw-txt","edw-epub",
+            ],
         },
     ],
     "ltex.language": "de-DE",

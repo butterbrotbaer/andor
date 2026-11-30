@@ -6,9 +6,12 @@
 \documentclass[10pt, a4paper, oneside]{book}
     \newcommand{\gend}[2]{#2} % Command für Gendern
     \setlength{\parindent}{16pt} % Indent bei Absatzanfang
-    % Command für Pu'Xif
+    % Command für Pu'Xif (die Variable 'puxif' ist definiert im Rezept in .vscode/settings.json)
+    \ifnum\directlua{tex.print(os.getenv('puxif')=='all' and 7776 or 0)}=7776 
+        \newcommand{\puxif}[1]{#1}
+    \else % D.h. die Variable 'puxif' ist undefiniert oder nicht 'all'.
         \newcommand{\puxif}[1]{}
-        %\newcommand{\puxif}[1]{#1}
+    \fi
 
 
 

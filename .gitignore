@@ -1,12 +1,13 @@
 # ALL FILENAMES LISTED IN THIS FILE ARE NOT TRACKED BY GIT.
 
-# Do not track the compiled pdfs.
+# Do not track the compiled files.
 chronik-der-andorversen.pdf
 alle-helden-ueberall.pdf
 das-erbe-des-wunderkindes.pdf
 das-erbe-des-wunderkindes-plain.pdf
-das-erbe-des-wunderkindes-plain.txt
-das-erbe-des-wunderkindes-plain.epub
+das-erbe-des-wunderkindes.txt
+das-erbe-des-wunderkindes-puxif.txt
+das-erbe-des-wunderkindes.epub
 
 # Do not track any file with one of the following extensions.
 *.aux

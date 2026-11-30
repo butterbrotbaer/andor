@@ -52,11 +52,11 @@ git merge main --no-ff
 
 2. **Mache den Projekt-Branch bereit für den Release:** *Nur CdA: Prüfe die Links in "Andor im Netz" und setze veraltete auf "ehemals".* Committe und pushe die Änderung der `????` zu richtigen Zeit- und Versionsangaben sowie die richtige `export-ignore` Kommentierung in `.gitattributes` (nur dieser Projekt-Branch kommentiert). Prüfe auf GitHub, dass ein zip-Download aus dem Projekt-Branch den richtigen Quelltext herunterlädt.
 
-3. **Mache alle Dateien bereit für den Release:** Kompiliere das PDF. Prüfe, dass im PDF die richtigen Zeit- und Versionsangaben stehen. Komprimiere das PDF. Exportiere, falls neu, das Cover in 1000x1414. *Nur EdW: Kompiliere das plain-PDF ohne* `\puxif` *und prüfe, dass es automatisch in eine plain-TXT-Datei und eine plain-EPUB-Datei konvertiert wird.*
+3. **Mache alle Dateien bereit für den Release:** Kompiliere das PDF. Prüfe, dass im PDF die richtigen Zeit- und Versionsangaben stehen. Komprimiere das PDF. Exportiere, falls neu, das Cover in 1000x1414. *Nur EdW: Kompiliere das plain-PDF. Prüfe, dass es automatisch in die Dateien* `das-erbe-des-wunderkindes.txt` *und* `das-erbe-des-wunderkindes-puxif.txt` *sowie* `das-erbe-des-wunderkindes.epub` *konvertiert wird. Die automatische Konvertierung basiert auf dem Befehl* `ebook-convert` *von calibre* (https://calibre-ebook.com/).
 
-4. **Mache die Taverne bereit für den Release:** Schreibe und veröffentliche in der Taverne einen neuen Beitrag zum Release. Ergänze die Links im Eingangsbeitrag des Threads.
+4. **Mache die Taverne bereit für den Release:** Schreibe und veröffentliche im Tavernenthread (https://legenden-von-andor.de/forum/viewtopic.php?f=11&t=10516) einen neuen Beitrag zum Release. Ergänze die Links im Thread-Eingangsbeitrag (https://legenden-von-andor.de/forum/viewtopic.php?p=121307#p121307).
 
-5. **Mache den Release:** Mache im Projekt-Branch einen neuen Tag. Drafte den neuen Release auf GitHub. Verlinke den Tavernenbeitrag in der Beschreibung. Hänge das komprimierte PDF mit dem richtigen Titel an. *Nur EdW: Hänge die plain-EPUB-Datei ohne* `\puxif` *mit dem richtigen Titel an.* Veröffentliche den Release. Überprüfe, dass die Download-Links im neuen Tavernenbeitrag und im Tavernenthread-Eingangsbeitrag funktionieren.
+5. **Mache den Release:** Mache im Projekt-Branch einen neuen Tag. Drafte den neuen Release auf GitHub. Verlinke den Tavernenbeitrag in der Beschreibung. Hänge das komprimierte PDF mit dem richtigen Titel an. *Nur EdW: Hänge* `das-erbe-des-wunderkindes.epub` *mit der richtigen Versionsnummer an.* Veröffentliche den Release. Überprüfe, dass die Download-Links im neuen Tavernenbeitrag und im Tavernenthread-Eingangsbeitrag funktionieren.
 
 6. **Update den Quelltext dieses Projekts im Haupt-Branch:** Merge den Projekt-Branch (sicherheitshalber nochmals gesynct) in den Haupt-Branch:
 
@@ -73,7 +73,7 @@ git merge wiedasprojektheisst --no-ff
 
 8. **Korrigiere den Projekt-Branch:** Checke den Projekt-Branch aus. Committe und pushe die Änderung der Zeit- und Versionsangaben zu `????`.
 
-9. **Mache die GitHub Page bereit für den Release:** Ergänze das komprimierte PDF, ein etwaiges neues Cover und die neuen Links auf der GitHub Page ( https://butterbrotbaer.github.io ). *Nur EdW: Update die plain-TXT-Datei samt* `\puxif`. Prüfe, dass die Download-Links und die pdfjs-Anzeigen funktionieren und das richtige PDF zeigen. Committe und pushe. Prüfe erneut, dass die Links und Anzeigen funktionieren.
+9. **Mache die GitHub Page bereit für den Release:** Ergänze das komprimierte PDF, ein etwaiges neues Cover und die neuen Links auf der GitHub Page (https://butterbrotbaer.github.io). *Nur EdW: Update die TXT-Datei mit* `das-erbe-des-wunderkindes-puxif.txt`. Prüfe, dass die Download-Links und die pdfjs-Anzeigen funktionieren und das richtige PDF zeigen. Committe und pushe. Prüfe erneut, dass die Links und Anzeigen funktionieren.
 
-10. **Führe Projekt-spezifische Schritte aus:** *Nur EdW: Mache ein Pu'Xif Update. Ergänze etwaige neue Fan-Geschichten an anderen Orten. Falls es mal wieder an der Zeit ist, Fan-Geschichten an anderen Orten auf den neusten Stand zu bringen, kopiere die Kapitel aus der plain-TXT-Datei ohne* `\puxif` *an den anderen Ort.*
+10. **Führe Projekt-spezifische Schritte aus:** *Nur EdW: Mache ein Pu'Xif Update. Ergänze etwaige neue Fan-Geschichten an anderen Orten (https://archiveofourown.org/series/6870911,https://www.fanfiktion.de/Die-Legenden-von-Andor/c/300004504). Falls es mal wieder an der Zeit ist, Fan-Geschichten an einem anderen Ort auf den neusten Stand zu bringen, kopiere die Kapitel aus* `das-erbe-des-wunderkindes.txt` *an den anderen Ort. Sende das komprimierte PDF an Gilda (https://legenden-von-andor.de/forum/viewtopic.php?f=26&t=11490).*
 
