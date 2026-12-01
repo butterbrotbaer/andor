@@ -5,7 +5,7 @@
 
 \documentclass[10pt, a4paper, oneside]{book}
     \newcommand{\gend}[2]{#2} % Command für Gendern
-    \setlength{\parindent}{16pt} % Indent bei Absatzanfang
+    \setlength{\parindent}{4pt} % Indent bei Absatzanfang
     % Command für Pu'Xif (die Variable 'puxif' ist definiert im Rezept in .vscode/settings.json)
     \ifnum\directlua{tex.print(os.getenv('puxif')=='all' and 7776 or 0)}=7776 
         \newcommand{\puxif}[1]{#1}
@@ -51,8 +51,8 @@
     \renewcommand{\sectionmark}[1]{\markright{#1}} % keine Nummerierung für die section-header
     \titleformat{\chapter}{\normalsize}{}{0pt}{}
     \titleformat{\section}{\normalsize}{}{0pt}{}
-    \titlespacing*{\chapter}{0pt}{0pt}{12pt}
-    \titlespacing*{\section}{0pt}{0pt}{12pt}
+    \titlespacing*{\chapter}{0pt}{0pt}{4pt}
+    \titlespacing*{\section}{0pt}{0pt}{4pt}
 
 \usepackage{tocloft}
     \cftpagenumbersoff{chapter} % keine Seitenzahlen im toc
@@ -97,8 +97,8 @@
 \begin{document}
 
 \pagestyle{empty}
-\fontsize{5}{6}\selectfont % Make fontsize smol.
-\sloppy % Prefer lots of whitespace over page overshoots.
+\fontsize{0.5}{2}\selectfont % Make fontsize smol.
+\sloppy % Prefer lots of whitespace over margin overshoots.
 
 
 Das Erbe des Wunderkindes und andere andorische Erzählungen.

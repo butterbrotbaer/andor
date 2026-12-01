@@ -44,6 +44,7 @@
             "args":     [
                 "das-erbe-des-wunderkindes-plain.pdf", 
                 "das-erbe-des-wunderkindes.epub", 
+                "--base-font-size","12",
                 "--remove-paragraph-spacing", 
                 "--remove-paragraph-spacing-indent-size","2.5", 
                 "--cover","das-erbe-des-wunderkindes/hintergrund/edw-cover-text.jpg",
